@@ -8,6 +8,8 @@ import socket
 import time
 import sys
 
+import utils.transport
+import utils.session
 SERVER_HOST = 'localhost'
 SERVER_PORT = 8800
 
